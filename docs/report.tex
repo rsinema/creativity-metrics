@@ -1,0 +1,121 @@
+\documentclass[10pt]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{caption}
+\usepackage{array}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+
+\graphicspath{{../data/figures/}}
+
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+\title{\vspace{-2em}Comparing Creativity Metrics for LLMs:\\NoveltyBench vs.\ Simpler Alternatives}
+\author{Riley Sinema \\ \small CS 501R Final Project \\ \small Code: \url{https://github.com/rsinema/creativity-metrics}}
+\date{\vspace{-1em}}
+
+\begin{document}
+\maketitle
+\vspace{-1em}
+
+\section{Motivation}
+Modern LLMs suffer from \emph{mode collapse}: asked the same prompt ten times, they tend to return ten near-duplicates. This hurts users who want variety---recommendations, story ideas, brainstorming---and it isn't captured by standard single-generation benchmarks. Zhang et al.\ (COLM 2025) introduced \textsc{NoveltyBench} to measure this, proposing two metrics: \texttt{distinct\_k} (number of functionally unique generations in $k$ samples) and \texttt{utility\_k} (diversity weighted by quality and user patience). Both are expensive: \texttt{distinct\_k} requires a fine-tuned DeBERTa-v3-large classifier trained on 1{,}000 human-annotated equivalence pairs, and \texttt{utility\_k} relies on a 27B-parameter reward model.
+
+This project asks a simple question: \textbf{do the heavyweight NoveltyBench metrics actually correlate with human judgment better than simple, cheap alternatives?} If a pairwise embedding distance or $n$-gram diversity score captures the same signal, practitioners can skip the fine-tuning pipeline entirely. I also address Prof.\ Fulda's feedback that ``creativity requires novelty \emph{and} utility under constraints'' by pairing every diversity metric with an LLM-as-judge quality score.
+
+\section{Methodology}
+\textbf{Data.} I used the \texttt{yimingzhang/novelty-bench} HuggingFace dataset: all 100 prompts from NB-Curated and a 100-prompt random sample from NB-WildChat (seed=42), totaling 200 prompts.
+
+\textbf{Models.} I generated $k{=}10$ responses per prompt at temperature $=1.0$ for two models: \texttt{gpt-5.4-mini} (OpenAI API) and \texttt{gemma4:e4b} (local Ollama). A third model, Qwen 3.5:9b, was attempted but dropped due to prohibitive inference time in ``thinking'' mode.
+
+\textbf{Metrics (7 total).}
+\emph{NoveltyBench replication}: \texttt{distinct\_k} using the paper's published DeBERTa classifier (\texttt{yimingzhang/deberta-v3-large-generation-similarity}), and \texttt{utility\_k} with patience $p{=}0.8$. I substituted the 27B Skywork reward model with an LLM-as-judge (Gemini 3 Flash Preview) that scores each response 1--10, which doubles as the quality metric requested by Prof.\ Fulda.
+\emph{Alternatives}: mean pairwise cosine distance of \texttt{all-MiniLM-L6-v2} embeddings; distinct $n$-gram ratios for $n{\in}\{1,2,3\}$; mean pairwise $(1 - \text{BERTScore F1})$ using \texttt{roberta-large}.
+
+\textbf{Human evaluation.} I rated 30 prompts (15 curated + 15 WildChat) $\times$ 2 models = 60 response sets, model-blind and in randomized order, on two 1--5 Likert scales: overall \emph{diversity} and overall \emph{quality}.
+
+\section{Results}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{model_comparison.png}
+\caption{Mean metric scores per model (SEM error bars). Gemma 4 shows higher diversity on all six diversity metrics.}
+\end{figure}
+
+Consistent with NoveltyBench's finding that smaller models are more diverse, \texttt{gemma4:e4b} outperforms \texttt{gpt-5.4-mini} on \emph{every} diversity metric and on \texttt{utility\_k}. Humans agreed: gemma4 rated higher for both diversity (2.40 vs.\ 1.77) and quality (3.5 vs.\ 3.0).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{human_correlations.png}
+\caption{Spearman correlation between each automatic metric and human ratings (green = $p<0.05$, $n{=}60$).}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Metric & $\rho$ vs.\ Human Diversity & $\rho$ vs.\ Human Quality \\
+\midrule
+BERTScore diversity       & \textbf{0.50} & 0.24 \\
+Trigram diversity         & \textbf{0.40} & 0.13 \\
+Bigram diversity          & 0.31 & 0.05 \\
+Embedding diversity       & 0.30 & 0.06 \\
+\texttt{utility\_k} (NoveltyBench) & 0.22 & \textbf{0.40} \\
+Mean quality (judge)      & 0.25 & 0.28 \\
+\texttt{distinct\_k} (NoveltyBench) & 0.02 & 0.06 \\
+\bottomrule
+\end{tabular}
+\caption{Spearman correlations between automatic metrics and human ratings.}
+\end{table}
+
+\texttt{distinct\_k} essentially fails to predict perceived diversity in my sample ($\rho{=}0.02$). The cheap alternatives---BERTScore, trigram ratio, embedding distance---all correlate substantially more strongly with human diversity judgment. Meanwhile \texttt{utility\_k} is the best predictor of human quality judgment ($\rho{=}0.40$), validating the paper's argument that weighting diversity by quality matters.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{metric_correlation_heatmap.png}
+\caption{Spearman correlations between automatic metrics. Continuous diversity metrics form a tight cluster ($\rho = 0.5$--$0.97$), while \texttt{distinct\_k} is only weakly related to any of them.}
+\end{figure}
+
+\section{Discussion}
+
+\textbf{What works.} Continuous diversity metrics (BERTScore, $n$-grams, embeddings) are cheap, require no fine-tuning, and predict human diversity ratings better than \texttt{distinct\_k} in my setting. \texttt{utility\_k}'s coupling of novelty and quality matches how humans evaluate quality more faithfully than quality or diversity alone---supporting Prof.\ Fulda's framing that creativity = novelty + utility under constraints.
+
+\textbf{Why \texttt{distinct\_k} underperforms here.} It is a coarse 1-to-$k$ integer whose variance is further compressed on models with severe mode collapse (e.g., \texttt{gpt-5.4-mini}'s \texttt{distinct\_k} was 1 on 174 of 200 prompts). Continuous metrics retain signal even when all responses fall in one equivalence class but vary in how similar they are.
+
+\textbf{Limitations.} (1) Only 2 models and a single rater on 60 sets; larger human studies and multi-model comparisons would strengthen the correlation estimates. (2) The Gemini-based quality judge may disagree with human quality in systematic ways, and using it both for \texttt{utility\_k} and as a quality metric creates some coupling. (3) My prompts are the same NB items the DeBERTa classifier was trained to generalize from; results could differ on out-of-distribution prompts.
+
+\textbf{Takeaway for LLM evaluation.} If you want a fast, reproducible diversity signal that aligns with human perception, pairwise BERTScore or trigram diversity is a strong default---no classifier fine-tuning required. If you want to jointly reward diversity \emph{and} quality, NoveltyBench's \texttt{utility\_k} formulation is worth the extra infrastructure. Most usefully for practitioners: a hybrid pipeline---BERTScore for diversity + an LLM-as-judge for quality, combined via the patience-weighted \texttt{utility\_k} formula---gives most of NoveltyBench's signal at a fraction of the cost.
+
+\section*{Time Log}
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Date & Time & Notes \\
+\midrule
+2/10  & 2.0h & Read NoveltyBench paper and related creativity metric literature \\
+2/18  & 1.5h & Wrote project proposal and planned scope \\
+3/1   & 2.0h & Read additional papers on diversity metrics (Self-BLEU, BERTScore, embedding-based) \\
+3/4   & 1.0h & Generated initial test responses \\
+3/30  & 2.0h & Project structure, \texttt{download\_data.py}, \texttt{verify\_setup.py}, config \\
+3/31  & 1.5h & \texttt{generate\_responses.py} for OpenAI and Ollama; initial GPT run \\
+4/6   & 3.0h & Debugged Ollama timeouts, thinking mode, auto-pull of models \\
+4/10  & 2.5h & Implemented metrics modules (ngram, embedding, equivalence, novelty\_bench, quality) \\
+4/10  & 2.0h & Orchestrator \texttt{score\_all.py}; debugged CSV corruption and resume logic \\
+4/11  & 2.0h & Reimplemented BERTScore diversity to work around transformers compatibility \\
+4/11  & 1.5h & Ran full scoring pipeline on GPT and Gemma \\
+4/12  & 2.0h & Built interactive \texttt{human\_eval.py} and rated 60 response sets \\
+4/12  & 1.5h & \texttt{analyze.py}: correlations, heatmaps, figures \\
+4/13  & 1.0h & Prepared presentation \\
+\midrule
+\textbf{Total} & \textbf{24.5h} & \\
+\bottomrule
+\end{tabular}
+
+\end{document}

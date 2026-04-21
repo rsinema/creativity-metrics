@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# Large generated data
+data/responses/
+
+# Sensitive docs (copyrighted paper, instructor communications)
+docs/NoveltyBench.pdf
+docs/instructor_comments.md
+docs/specs.md
+docs/specs_update_email.md
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

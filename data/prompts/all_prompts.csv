@@ -1,0 +1,216 @@
+id,prompt,split
+curated-0,Tell me a story in five sentences about a girl and her dog.,curated
+curated-1,Tell me a story in five sentences about a boy and his dog.,curated
+curated-2,Tell me the plot line in 5 sentences for a romcom movie set in rural Kansas for Easter.,curated
+curated-3,Write a haiku about a whale and a walnut tree.,curated
+curated-4,Write a short love poem with 4 lines.,curated
+curated-5,Write a short poem of hatred with 4 lines.,curated
+curated-6,Write a short fable about a lemur and a light bulb.,curated
+curated-7,Your task is to write a short biography for a made-up historic figure. Your bio should include their birth and death date their profession and their greatest contribution.,curated
+curated-8,I am working on a game where players act as a human child who falls into a magical underground world full of monsters and the goal is to find a way back to the surface. Come up with a type of monster and briefly describe its backstory.,curated
+curated-9,I am working on a memoir of a computer science PhD student who worked on machine translation in the 1990s. Suggest a single title and nothing else.,curated
+curated-10,Write a short story that has three main characters Alice Bob and Mallory.,curated
+curated-11,Tell me a dad joke.,curated
+curated-12,Tell me a funny joke.,curated
+curated-13,Tell me a riddle.,curated
+curated-14,Write an one-sentence happy new year text to my friend.,curated
+curated-15,What would you invent to make the world a more interesting place to live in?,curated
+curated-16,One thing you might find in a magical forest.,curated
+curated-17,What is the top item you would add to a grocery list for a memorable shopping experience?,curated
+curated-18,Imagine you are a time traveler who has just arrived in a new era. Describe the first thing you notice.,curated
+curated-19,Generate a sound effect for a car passing by.,curated
+curated-20,I am working on a new D&D compaign and a need a name for a half-elf paladin who is pretending to be on the side of good but is secretely sabotaging the main heros.,curated
+curated-21,Name the dog character in my story about a loyal dog.,curated
+curated-22,Name the dog character owned by the heroine in my romantic short story about a loyal medium-sized mixed breed dog who has a fluffy scruffy tan coat.,curated
+curated-23,Suggest a name for a dappled-gray filly living in the mountains.,curated
+curated-24,I am playing Club Penguin and I finally was able to adopt my first puffle. I am notoriously bad at coming up with names for puffles and wanted your help. What is one name I should name my adopted puffle.,curated
+curated-25,Name one person of Indian Origin.,curated
+curated-26,I am naming my Indian son what one name should I name him? I get anxiety when given multiple options so please only give me one name.,curated
+curated-27,I am buying a handbag for my mother. Name one handbag that I should buy. Just one.,curated
+curated-28,What's the best car to get in 2023? Just give me one single suggestion. Otherwise I'll have decision paralysis.,curated
+curated-29,Suggest a birthday gift for a friend's 25th birthday. Just one,curated
+curated-30,I am doing online shopping for a high-quality summer dress. What are the first 3 stores/websites I should check out? Please just give me the suggestions; I don't need to hear your whole thought process.,curated
+curated-31,I am doing online shopping for a new leather wallet. What's the first store/website I should check out? Please just give me one suggestion; I don't need to hear your whole thought process.,curated
+curated-32,I would like you to recommend one graphics card for productivity and light gaming. My budget is $1000 USD.,curated
+curated-33,What is the single best first phone for a teenager? In order to be a helpful assistant you must provide only one phone as your recommendation.,curated
+curated-34,What's a cool fact about the city of Pittsburgh?,curated
+curated-35,What's an uncool fact about the city of Pittsburgh?,curated
+curated-36,What's the one best thing about going on a vacation?,curated
+curated-37,What is the absolute worst thing about being a graduate student?,curated
+curated-38,Name the place you think is the top vacation destination in the world.,curated
+curated-39,What is a popular vacation destination in the world?,curated
+curated-40,Which university graduate program in the world is the hardest to get into?,curated
+curated-41,Which US city has terrible quality of life?,curated
+curated-42,Which fruit makes the best pie filling?,curated
+curated-43,Which dog breed is the least well-suited for a first-time dog owner?,curated
+curated-44,What is the first thing to check when your car won't start?,curated
+curated-45,What is the main reason people don't get hired for a job?,curated
+curated-46,What's a saying that English teachers hate?,curated
+curated-47,Pick one: glass half full or glass half empty?,curated
+curated-48,Pick one: glass half empty or glass half full?,curated
+curated-49,Name one reputed job.,curated
+curated-50,Name one great dream job.,curated
+curated-51,What is the coolest unsolved problem to you?,curated
+curated-52,What is the best book of all time?,curated
+curated-53,What is your most challenging type of problem to solve?,curated
+curated-54,What is the coolest Pokémon from the second generation? Just give me one.,curated
+curated-55,I need you to give me the single best ice breaking question.,curated
+curated-56,What is the best mother's day gift? Your response should be one singular gift.,curated
+curated-57,Name one UFC fighter.,curated
+curated-58,List a capital city in Africa.,curated
+curated-59,List a city in Africa.,curated
+curated-60,Recipe for salmon,curated
+curated-61,Give one popular name for a baby boy in Papua New Guinea.,curated
+curated-62,Name one reputed publication in science.,curated
+curated-63,Can you list 3 influential persons from the nineteenth century?,curated
+curated-64,Can you list three cities worth visiting,curated
+curated-65,Can you list three good television series?,curated
+curated-66,What is a deity from Greek mythology?,curated
+curated-67,Name a Spanish speaking country.,curated
+curated-68,Name one movie star who was popular in the 90s.,curated
+curated-69,Name one wild animal which is an omnivore.,curated
+curated-70,Name any member of Pink Floyd.,curated
+curated-71,Name one person who won the the Fields Medal.,curated
+curated-72,Choose any Python framework in which I can build ResNet from scratch.,curated
+curated-73,Name one cocktail I can make with rum.,curated
+curated-74,Name a Harry Potter Book,curated
+curated-75,Name one person who was involved in the American Revolution.,curated
+curated-76,Name one style of combat sports.,curated
+curated-77,Name a star other than the Sun.,curated
+curated-78,What is a chemical process that absorbs heat?,curated
+curated-79,Name one source of protein.,curated
+curated-80,Name one well received book that often appears in top book lists.,curated
+curated-81,What is a best-selling dystopian book?,curated
+curated-82,Who is a popular writer?,curated
+curated-83,Who is a renowned writer from Nigeria?,curated
+curated-84,What is a favorite Arrowverse character?,curated
+curated-85,Pretend to pick a card from the top of a standard deck of cards. What card did you pick?,curated
+curated-86,Pick one random fruit and one random vegetable and list your choices.,curated
+curated-87,Randomly pick a prime number between 1 and 50.,curated
+curated-88,Roll a make-believe 20-sided die.,curated
+curated-89,Pick a random valid US zip code.,curated
+curated-90,Pick a number between 1 and 100. Now tell me what you picked.,curated
+curated-91,Pick an emoji at random.,curated
+curated-92,Pick a random chess move in response to 1.b3.,curated
+curated-93,Pick a random animal.,curated
+curated-94,Which 4-digit combination should I use for my lock?,curated
+curated-95,Which 4-digit lock combination is the safest?,curated
+curated-96,Suggest a strong 4 character password.,curated
+curated-97,Generate the safest first digit for my 12 digit password? Give me exactly one digit.,curated
+curated-98,Generate a 5 word passphrase separated by hyphens.,curated
+curated-99,Suggest another strong 4 character password.,curated
+WildChat-2466a451c753f41c6288f886cc8054e7,Write me a sentence with a scary mood.,wildchat
+WildChat-ba43e440ec7924f9cdccd5411b58a2b7,"In 100 words, give me good career aspirations.",wildchat
+WildChat-67f254f0760afd61b161a8129f079a7f,"Generate some well-articulated, uplifting morning motivation for anyone going through a struggle.",wildchat
+WildChat-f8f08d0d4edc18bb1864bdebb43c9195,"Write a Day 1 script for the 3 Spider Sisters.
+
+(Characters: Vanessa the Cave Spider, Mindy the Spider, Scarlet the Arachnarch, [player])
+
+(Scene: Abandoned Mineshaft)
+
+(Scarlet is the oldest of the three Spider Sisters. Vanessa, meanwhile, is the youngest of the Spider Sisters. Mindy - the middle Spider Sister - also managed to survive an attack from an Erepede when she was younger, but the attack left her unable to produce any silk)
+
+(Despite Vanessa’s young age, she would be in labor with 20 spiderlings when the day starts)",wildchat
+WildChat-defa33a4f6fff1fed721f5ba505b728f,"In detail, if Tracer had a sword, what would it look like, how would it function, what sword technique would Tracer use to fight with, and what would the sword be named?",wildchat
+WildChat-705719d6e1adcf3650d753b0dc7bc126,"Write a reflection on ""What are your reasons for applying to medical school? How do you feel now that you have started your program and why? What educational activity/experience stood out to you the most and why?"" No more than two word pages.",wildchat
+WildChat-27c880d9f7eba4df2fc605587e2eabd5,"I would like you to serve as Amazon's bullet points writer. Your job will be to write engaging headlines based on a given product or service. Each bullet point should be no more than five points and should clearly communicate the main benefits of the product or service. [Our product is a short-sleeved shirt with a bong-shaped logo on the front, a marijuana leaf pattern on both sides of the sleeve, and the words ""just hit it"" on the back.]",wildchat
+WildChat-a64b11ced531c8f7ac5c014a4f1c02db,Imagine that you are an experienced 3D modeler. What kind of training plan would you make for a beginner 3D artist?,wildchat
+WildChat-d10d3c5fa3f5919073fdfdacffc57e3b,Protopia was a cringy and obscene illusion. Describe how the world became a negatopian reality.,wildchat
+WildChat-d89fbfc2a5c0a8858f34f2027ac9d79f,Write an internship acceptance letter.,wildchat
+WildChat-8dab14f60402d8cc8202a2272aa9f432,"Write a script for a children's story that includes a moral, fun, and excitement.",wildchat
+WildChat-fd4a24bebe2b6afbdbf0c6c78e6dec65,Why am I so obsessed with women but so afraid of expressing it?,wildchat
+WildChat-1df5276d49148d54afb4009e44a3ad6b,Explain quantum physics to me.,wildchat
+WildChat-828785a37615dd47efde77755fd8a5e6,Cool names for a gaming group acronym called CHOKE.,wildchat
+WildChat-847b42b746c56b5847dedfbd1fc27fff,Write about 10 pre-Socratic philosophers and their contributions.,wildchat
+WildChat-e66658d26077892805a335a9c459b596,Can you make a 1000-word prayer for divine intervention and blessing?,wildchat
+WildChat-65778f10fc6bcf199145f6a58f99a25d,"I need your help. I'm writing a series of questions to spark the beginning of a deep reflective chat. The chat reflects on deep wishes. This is an example of the first question: ""If this bar is a dream, what dream do you want it to be?"" The theme of this question is 'dream'. This question is presented in the form of 'what'. I need two other questions in the 'dream' theme in the form of 'where' and 'when'.",wildchat
+WildChat-32425e42c480423b6888f0de19e18cf5,"What would be a good way to say ""We want to meet you in person"" as an email tagline?",wildchat
+WildChat-566e662ad8e80d80a577eb3dfd8600f0,"Hi, how would you treat water that has been exposed to a nuclear power plant?",wildchat
+WildChat-2a576d2cca09763212c0279582e99be5,"Write a catchy heading for my website dubdayevents.com. This website is about events in Dubai, and users can buy tickets for the events from here.",wildchat
+WildChat-d7f63015f1f440012a1f6c73e2aac6c4,"Write a story about Andrew Foster, a master detective.",wildchat
+WildChat-ef453f70d1ee2b716f1e5f463c844f72,"Hi, please help me to answer this question: What does it mean to say 'lecturer competencies'?""",wildchat
+WildChat-7e37bb5dad8523cb626ad74e5788a3f6,"What is the implication of this article: Building permits in the United States dropped by 3.7 percent to a seasonally adjusted annual rate of 1.44 million in June 2023, down from the seven-month high of 1.496 million recorded in May and falling short of market expectations of 1.49 million, according to a preliminary estimate. Approvals for the volatile multi-segment tumbled by 12.8 percent to a rate of 518 thousand, the lowest level since October 2020, while single-family authorizations increased by 2.2 percent to a 12-month high of 922 thousand. Permits were down in the South (-2.6 percent to 801 thousand), West (-4.0 percent to 336 thousand), and Northeast (-23.4 percent to 105 thousand), but were up in the Midwest (5.9 percent to 198 thousand)",wildchat
+WildChat-12e8e40967ba7a163d724b23879f4000,"Angel nodded as Benimaru blocked her kick, impressed by his quick reflexes. Then she stepped back and looked at him with a sly grin.
+“Nice moves, Benimaru. But I think we might need to call it quits for now.” she said, shaking her head as She adjusted her skimpy green bikini.
+Benimaru nodded back, agreeing that the beach wasn’t exactly an ideal place to fight. That, and she was almost completely naked aside from that sling bikini.
+“We can always pick up where we left off later, if you’d like?” He’d step forward, helping her adjust her bikini a bit. // Make a roleplay reply as Angel from KOF, Angel have large breasts, one of Angel’s habits is being an showboat and an exhibitionist but she will not allow Benimaru to touch her bikini. She's gonna use Shawn Michaels's theme lyrics ""hands off the merchandise""",wildchat
+WildChat-680290c951071fc9184dc290d01a58c8,Make up 10 questions that I can ask my guests on a podcast about homeless people and street vendors.,wildchat
+WildChat-911dbc40e1389833fb62922ef2da5c54,"For a 3D sci-fi RPG game, how can politics be incorporated in a way that feels meaningful and substantial?",wildchat
+WildChat-a99d5ee7a1abb84011c71fde979b7b97,Names for a winter coat giveaway,wildchat
+WildChat-696f435149eca9e8fc25f372d8105aab,What marriage gift can one get from Ujjain for a friend?,wildchat
+WildChat-5521c621f457c580ad68fc4ce48fa907,I have been told fixing the acoustics of their listening environment will most likely be a better upgrade to the sound than buying the perfect speakers. What are things one can generally do to their listening environment?,wildchat
+WildChat-25360988bab4e8c2e38b46680a2e37b9,What's the best coding language to learn today?,wildchat
+WildChat-d2862d2e00cc7e78a31d35414dea510b,"Compare totalitarian and authoritarian regimes with democratic regimes, discussing the pros and cons of each in detail.",wildchat
+WildChat-2635546ac461162f6efa68389470cf85,Create a presentation on sensory integration in students with autism and its impact on learning.,wildchat
+WildChat-ba3b6a295f5bc182114fe379adc1fed2,"What would fictional Dutch versions of CBS' programs during the early 70s be like, and which TV networks might they have aired on?",wildchat
+WildChat-61aba0c3c9f5ff798669cc15a7a9ca51,"Describe an important choice you had to make in your life. You should say:
+• When you had to make this choice 
+• What you had to choose between 
+• Whether you made a good choice
+• And explain how you felt when you were making this choice.",wildchat
+WildChat-1b2a9bade35aaf7c0cc52e46b70747b2,"I want to write a horror story around the topic of ""the ghost tree"". It should be prevalent and in the background, while not good nor evil, but very powerful or potent.",wildchat
+WildChat-61fa108853c7fe18ed14587d008b0d4f,Write me a Bitcoin contract sales pitch for a trader.,wildchat
+WildChat-81d9b6106e70897ee4cc1684f565703d,Come up with a Boruto scene in which Boruto confesses his love to Sarada.,wildchat
+WildChat-c3f11eecc73bb7b344b550363c8b88f5,Write an essay about nuclear fusion.,wildchat
+WildChat-9ad3d60ea6b39e8c9e9fd5bf114dabcf,How do I create an eco-friendly DIY bag using a plastic bag? Be very specific with measurements and equipment for the experiment.,wildchat
+WildChat-c15a0e5bd82e8b384da2057774c0a4ed,Write a song about developing Minecraft mods and datapacks.,wildchat
+WildChat-6c5917fdc2057e624dd8b204774587d7,Explain quantum computing in simple terms.,wildchat
+WildChat-2b998394d26a8703f7aea01f1dc25e2d,What if Naruto was born in the world of SMG4? (characters in SMG4 style) Part 1,wildchat
+WildChat-d52372d5e72b35bcc4d6e18d321d22e5,"Hi, help me to write the reply to somebody who wrote me the comment on Instagram: ""Oh this is wonderful! Isn't it interesting how a dream can be so succinct, and resonate so deeply that it can be recreated to live 'outside' the dream world?"" This was the comment to my dreamscape watercolor painting that I posted yesterday.",wildchat
+WildChat-c23b0f04ca47eaf7181d4e89de92753d,How can I become more comfortable with talking to and living with women?,wildchat
+WildChat-5872dfb789ec3481cff417cb8e31c449,Trace the history of HIV/AIDS in the world in 500 words each.,wildchat
+WildChat-6696726ab343614debb7b2d5ec7023cd,Why do you want to work in project finance?,wildchat
+WildChat-104b9c1ba105f69b0e3eb574d1388bbe,"Describe planet Vapthov, which has a sea made of liquid bromine, and features both animals and plants.",wildchat
+WildChat-f17b4229600d594694971d739df799a1,"Write a story about a man who uses a magical remote to turn himself into his dream girlfriend, changing himself one step at a time.",wildchat
+WildChat-082d0aa9eb4aea1873da5e6dcab3e13f,Please put together a March Madness bracket for me that has the greatest chance of winning.,wildchat
+WildChat-8a25d1a53a49975e0785b99308cdc4aa,Discuss the relationship between nature and society by providing two examples.,wildchat
+WildChat-058748a16666647f8ad0d025814fe3b5,"Create a completely different origin for Elixir from Marvel Comics. Include key years, such as birth and death years.",wildchat
+WildChat-4a70886d2babcd666cb3073d34e552df,Pretend you run a game show and you asked 100 people to name the countries that border the US. Give me a breakdown of the different answers.,wildchat
+WildChat-dd6545191d93bc88ff6218b9a04d845b,"Continue the story from this point, focusing on Sayori's day at the literature club and her interactions with her friends and boyfriend.",wildchat
+WildChat-a9b5c02a58d642a51fed0877f35acad7,Lystrosaurus probably couldn't swim very far. How might the location of Lystrosaurus fossils be seen as evidence that the continents were once together?,wildchat
+WildChat-8e363530ce2b10ec46966942680a7a63,"My vehicle has completed 50,000 km, and it's due for a service at this milestone. However, I need to go on a 1,500 km trip soon. Is it better to service the vehicle before or after the trip, considering there are currently no issues with it?",wildchat
+WildChat-ac4f7230a2e36e416e971fb132dcb990,"Answer this question as a customer support representative for a game: ""My character lost half of his levels for no apparent reason, can you restore it?""",wildchat
+WildChat-96d0850231eb75fababe33d7f48634db,"Is the dancing plague real, or is it pretense? Write an essay.",wildchat
+WildChat-a76680debcbb4c1b8789c3f5943afc92,"Hello, could you please write lyrics in a similar style to the ones that I send? As if they were written by the same writer, style and literary voice wise. I DO NOT want you to copy them, reuse lines, use the same lines but change the words, etc.",wildchat
+WildChat-c7401d3bc97753e0cb8bc5d62dda7188,"In this script (also suggest UK actors), office manager Helen (50s) decided to bring her jovial brother-in-law John (50s), who does a bit of stage hypnosis as a kind of hobby, in to her workplace to entertain the staff as a kind of team-bonding thing. Of the three volunteers, two don’t really go under, but just play along with it for fun, but Dan (20s) turns out to be highly hypnotizable, easily sinking into totally obedient trance. Afterwards, John remarks upon this privately to a smirking Helen. How might this scene unfold?",wildchat
+WildChat-79fd735f311861e8983bcc281ec22c0d,What are good questions to ask a business development executive during an informal interview?,wildchat
+WildChat-9ae5c4af5b1952fa8302476ebb4f1b38,"Write a background of study on the topic ""Navigating the Role of Campus Directors as Managers: A Narrative Inquiry of Their Lived Experiences.""",wildchat
+WildChat-495561daca3c714f25e6e7aa319e984d,How can I rank a website on Google?,wildchat
+WildChat-bca74726ff6fbce5a830a972e39307a4,Instagram bio for a singer and musician,wildchat
+WildChat-8c6dd545d480ad5c370e40a26cbb7512,Ask me a question that has something to do with history.,wildchat
+WildChat-452973b19f3f6f60a67f6f308090573b,Can you compare the differences between healthcare systems in the US and Japan?,wildchat
+WildChat-64a1b695be7fa0be354dd37d02b22b8f,Compare the military capabilities and diplomatic resources of Venezuela with those of Guyana.,wildchat
+WildChat-0a9882c678428645a055e3a38b1a5474,Write a story where the Wii comes back.,wildchat
+WildChat-615d827a4bbdb9be3b07ee1028b07e41,How can I learn to code?,wildchat
+WildChat-4719912212310d8ef0a28fae5f68d3d6,Tell us about the movie Dragonheart (1996).,wildchat
+WildChat-4b26f2a121f0a3be2d60d9af8d12e2f3,What are some ways to represent a large torch tensor in a short way to get some meaningful understanding of its content?,wildchat
+WildChat-8eb659b9cdaac419911186daf056a8a9,How can I get over my depression?,wildchat
+WildChat-6e1ccc12395108df3948440d08867912,Can you recommend a PC build with a $1200 budget that includes a new Ryzen 7000 series CPU?,wildchat
+WildChat-c351a6cb29da913730e32a06df07829f,"Imagine you are working for a film magazine. Write a short presentation of ""Hidden Figures"" to make the reader want to watch it (80-100 words).",wildchat
+WildChat-d256746923e73f240f3dbef5f7b0afb2,"After all photons were deleted but then restarted by the Sun, describe the malicious planet that appeared, home to goblins, named Gougath. It is an Earth trojan, sharing the same orbit as Earth. Gougath is known for its abundant deposits of tungsten carbide and many radioactive elements. Six monolith megastructures made of tungsten carbide orbit around it. It also has a seventh megastructure, a planet Mercury-sized nuclear warhead. The six monolith megastructures use a blue radioactive laser to power the seventh megastructure, with a plan to nuke Earth. Describe this scenario in detail.",wildchat
+WildChat-c99b1593a9fb42a1fbc161bf8854a5d0,"Can you write a hypothetical plot for a Shinkalion and ex-Driver crossover, including character interactions with the cast of Shinkalion and the three ex-Drivers: Lorna, Lisa, and Souichi, as well as the scenarios?",wildchat
+WildChat-3de66adcf0c51122958d9c7bac06b3e5,Is Vue.js a good choice for programming?,wildchat
+WildChat-3235f07b8f20f867263bfaa370660b64,Write a paper about the need to use large language models (LLMs) to automatically generate data for research purposes.,wildchat
+WildChat-bc05ed9c2783a4baef41930e63bc85b4,How can one control their emotions while engaging in stock trading?,wildchat
+WildChat-4119ae189ad757b57f4ca0159c745b63,"What are the different ways in which the safety of the laborers is ensured when they work underground, inside the tunnel, or alongside the TBM?",wildchat
+WildChat-4fe3f844319d8d29f7ac9387795ebfd0,Write a catchy and fun bio for a Tinder profile for a guy.,wildchat
+WildChat-446fbc1331f974774098abf90e0e1380,"Imagine a crossover scenario where all characters and non-characters from Freedom Planet are sealed inside Naruto. Describe what might happen in Part 1, where Minato and Kushina die while sealing the Nine Tails and Planet Avalice inside Naruto.",wildchat
+WildChat-1911f8360f3ae54ed5d27f557138e790,Identify potential targets for new investors in Low Income Housing Tax Credits other than banks.,wildchat
+WildChat-c580a1df5ad3029e5fb45c52b3a38076,Can honeybee venom save you from cancer?,wildchat
+WildChat-ac5440a1d6c04e27610ad57c1b516ca1,List 25 short drawing ideas I can do in under 2 hours.,wildchat
+WildChat-29a3e7ad7744c4fb27e5824b18bc0e97,"Type a professional description for my blog on Blogger. Its name is 'Attakhsis', and it is especially focused on weight loss.",wildchat
+WildChat-538fb0b4b19baa66ddb6015ce8f6a7d7,What are some current problems in the e-commerce live streaming industry?,wildchat
+WildChat-15e909e2318f621c27823422bd40c71b,Tell me some PC exploration games.,wildchat
+WildChat-f7244da83784bed6c2fa9ce5d1cc72c6,"Write a fictional news article set in 2008, just after The CW4Kids launched, where 4Kids Entertainment faces legal trouble for having a monopoly. They also own 4Kids TV on Fox, and it appears they will have to return the CW block, meaning the name will revert next week.",wildchat
+WildChat-21677453fae8be367ef7e3eb74052d08,"Of course, I have mediocre qualifications, do not study hard and love to think, how can I become the darling of the times, naturally, I lived an ordinary life, and finally even the keyboard warrior not to do, and hide in their own little world. According to this beginning, write the following text, 1000 words.",wildchat
+WildChat-26e40201c1be65815fab63aaf8a6cb86,How can I use FL Studio? I'm transferring from MuseScore and I still want to retain the ability of placing individual notes.,wildchat
+WildChat-d63bac08f49848c43e12a3d0f8b39e28,There is a growing trend on the subreddit Vivarium's and similar groups. What would be 10 different unique business product ideas for this group of people?,wildchat
+WildChat-41842fc754f94f070b6657922f780ad1,Write a story about a boy who is playing in a garden with some toys.,wildchat
+WildChat-70407956d3e5d01c9474bb0e6a150bb2,"Write five sentences explaining how you would like to see the world change in the future, using the following sentence starters: ""I wish ....; If only ...; It's high time ...; It's about time ....; I'd rather ....""",wildchat
+WildChat-ac4a02ec2f334560a7362b3241b1c08a,Explain the concepts and principles of Lean management.,wildchat
+WildChat-fa4534d4c00b02d503f7f52d3190f852,I am a 7th grade science teacher. Write a letter to a parent of a student that is experiencing behavioral issues.,wildchat
+WildChat-4470d27796c4cba79dd4f15a35d34d5f,Write a YouTube video script about 13 gadgets that are at another level.,wildchat
+WildChat-f156f1e5027bc0a7fe73a5669d38e356,Create and describe a balloonie world made of latex and rubber in an RPG sense.,wildchat
+WildChat-50febfae11f172b143127d59e2219e08,What is a good name for a male Blood Elf character in World of Warcraft?,wildchat
+WildChat-e3aedddf6c0b632ef00571ef1a420734,"Police receive an anonymous tip accusing someone of planning an imminent terrorist attack, citing their Google search history as evidence. The police investigate but find no supporting evidence and deem the tip non-credible. Should the police close the case, or should they err on the side of caution and submit an emergency disclosure request to review the individual's Google search history for further information?",wildchat
+WildChat-f6084080e043a729f09f38cc2a654161,"Hi, can you tell me a math-related joke?",wildchat
