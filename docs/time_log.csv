@@ -1,0 +1,15 @@
+date,time,notes
+2/10,2 hours,read NoveltyBench paper and related creativity metric literature
+2/18,1.5 hours,wrote project proposal and planned scope
+3/1,2 hours,read additional papers on diversity metrics (Self-BLEU BERTScore embedding-based)
+3/4,1 hour,generated initial test responses
+3/30,2 hours,project structure download_data.py verify_setup.py config
+3/31,1.5 hours,generate_responses.py for OpenAI and Ollama; initial GPT run
+4/6,3 hours,debugged Ollama timeouts thinking mode auto-pull of models
+4/10,2.5 hours,implemented metrics modules (ngram embedding equivalence novelty_bench quality)
+4/10,2 hours,orchestrator score_all.py debugging CSV corruption and resume logic
+4/11,2 hours,reimplemented BERTScore diversity to work around transformers compatibility
+4/11,1.5 hours,ran full scoring pipeline on GPT and Gemma
+4/12,2 hours,built interactive human_eval.py and rated 60 response sets
+4/12,1.5 hours,analyze.py correlations heatmaps figures
+4/13,1 hours,prepared presentation
